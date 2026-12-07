@@ -11,7 +11,7 @@ Supported dialects:
 - Draft 2019-09
 - Draft 2020-12
 
-The library is consumed through NuGet (currently 5.0.0). The version under test is specified in the
+The library is consumed through NuGet (currently 5.0.1). The version under test is specified in the
 [project file](dotnet-lateapexearlyspeed-jsonschema.csproj).
 
 ## Build and test
@@ -82,7 +82,8 @@ if ($LASTEXITCODE -ne 0) { throw "Native build failed." }
 
 [test-fixtures.ps1](test-fixtures.ps1) checks the bundled transcripts for meta-schema resolution,
 custom vocabularies, format behavior and registry retrieval URIs across all supported dialects.
-Registry checks cover absent, relative and differing absolute `$id` values.
+Registry checks cover absent, relative and differing absolute `$id` values, along with `$ref` to
+external Boolean schemas (`true` and `false`) by retrieval URI.
 It validates response counts, sequence IDs, result shapes
 and expected validity values. Errors, skips and mismatches fail the check. These fixtures are
 regression tests, not the complete official JSON Schema Test Suite.

@@ -22,12 +22,18 @@ $fixtures = [ordered]@{
         1 = @($true, $false)
         2 = @($true, $false)
         3 = @($true, $false)
-        4 = @($true, $false)
-        5 = @($true, $false)
+        4 = @($true)
+        5 = @($false)
         6 = @($true, $false)
         7 = @($true, $false)
         8 = @($true, $false)
-        9 = @($true, $false)
+        9 = @($true)
+        10 = @($false)
+        11 = @($true, $false)
+        12 = @($true, $false)
+        13 = @($true, $false)
+        14 = @($true)
+        15 = @($false)
     }
 }
 
